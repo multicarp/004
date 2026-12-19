@@ -28,28 +28,17 @@ input {
 
 <body>
 
-<div>
 ANOANIMUS SYSTEM<br>
 -----------------<br><br>
-
 FILE 004 / 012<br><br>
-
 ACCESS RESTRICTED.<br><br>
 
 C:\ANOANIMUS&gt;
 
 <form id="answerForm" style="display:inline;">
-  <input
-    id="answer"
-    type="text"
-    autocomplete="off"
-    autocorrect="off"
-    spellcheck="false"
-    autofocus
-  >
+  <input id="answer" type="text" autocomplete="off"
+  autocorrect="off" spellcheck="false" autofocus>
 </form>
-
-</div>
 
 <script>
 const form = document.getElementById("answerForm");
@@ -68,6 +57,10 @@ form.addEventListener("submit", function(e) {
     document.body.appendChild(link);
     link.click();
     link.remove();
+
+    setTimeout(function() {
+      window.location.href = "stage05.html";
+    }, 1500);
 
   } else {
     alert("ACCESS DENIED");

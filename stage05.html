@@ -23,6 +23,10 @@ input {
   width: 250px;
   caret-color: #ccc;
 }
+
+a {
+  color: #ccc;
+}
 </style>
 </head>
 
@@ -30,17 +34,32 @@ input {
 
 ANOANIMUS SYSTEM<br>
 -----------------<br><br>
+
 FILE 005 / 012<br><br>
+
 ACCESS RESTRICTED.<br><br>
+
+PREVIOUS FILE: 004<br>
+STATUS: RECOVERED<br>
+REFERENCE: DESERT BREATH<br><br>
+
+The previous record has been verified.<br>
+A new fragment has been recovered.<br>
+Its contents remain restricted.<br><br>
+
+FILE 005 is awaiting authorization.<br><br>
 
 C:\ANOANIMUS&gt;
 
 <form id="answerForm" style="display:inline;">
-  <input id="answer" type="text" autocomplete="off"
-  autocorrect="off" spellcheck="false" autofocus>
+  <input id="answer" type="text"
+  autocomplete="off"
+  autocorrect="off"
+  spellcheck="false"
+  autofocus>
 </form>
 
-<div id="status"></div>
+<div id="status" style="margin-top:20px; white-space:pre-line;"></div>
 
 <script>
 const form = document.getElementById("answerForm");
@@ -52,7 +71,10 @@ form.addEventListener("submit", function(e) {
 
   if (input.value.trim().toUpperCase() === "EGYPT") {
 
-    status.textContent = "ACCESS GRANTED\nDOWNLOADING FILE 006...";
+    status.innerHTML =
+      'ACCESS GRANTED.<br>' +
+      'FILE 006 FOUND.<br><br>' +
+      '<a href="./AM241.docx" download>DOWNLOAD AM241.DOCX</a>';
 
     const link = document.createElement("a");
     link.href = "./AM241.docx";
@@ -63,7 +85,7 @@ form.addEventListener("submit", function(e) {
     link.remove();
 
   } else {
-    alert("ACCESS DENIED");
+    status.textContent = "ACCESS DENIED.";
   }
 
   input.value = "";

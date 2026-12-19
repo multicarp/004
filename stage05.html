@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOANIMUS // 05</title>
+
+<style>
+body {
+  background: black;
+  color: #ccc;
+  font: 15px Consolas, monospace;
+  padding: 18px;
+}
+
+input {
+  background: black;
+  color: #ccc;
+  border: none;
+  outline: none;
+  font: inherit;
+  width: 250px;
+  caret-color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+ANOANIMUS SYSTEM<br>
+-----------------<br><br>
+FILE 005 / 012<br><br>
+ACCESS RESTRICTED.<br><br>
+
+C:\ANOANIMUS&gt;
+
+<form id="answerForm" style="display:inline;">
+  <input id="answer" type="text" autocomplete="off"
+  autocorrect="off" spellcheck="false" autofocus>
+</form>
+
+<script>
+const form = document.getElementById("answerForm");
+const input = document.getElementById("answer");
+
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  if (input.value.trim().toUpperCase() === "EGYPT") {
+    alert("ACCESS GRANTED");
+    window.location.href = "https://multicarp.github.io/Anoanimus/";
+  } else {
+    alert("ACCESS DENIED");
+  }
+
+  input.value = "";
+  input.focus();
+});
+</script>
+
+</body>
+</html>

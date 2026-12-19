@@ -40,24 +40,28 @@ C:\ANOANIMUS&gt;
   autocorrect="off" spellcheck="false" autofocus>
 </form>
 
+<div id="status"></div>
+
 <script>
 const form = document.getElementById("answerForm");
 const input = document.getElementById("answer");
+const status = document.getElementById("status");
 
 form.addEventListener("submit", function(e) {
   e.preventDefault();
 
- if (input.value.trim().toUpperCase() === "EGYPT") {
-    status.textContent = "ACCESS GRANTED";
+  if (input.value.trim().toUpperCase() === "EGYPT") {
+
+    status.textContent = "ACCESS GRANTED\nDOWNLOADING FILE 006...";
 
     const link = document.createElement("a");
-    link.href = "AM241.docx";
+    link.href = "./AM241.docx";
     link.download = "AM241.docx";
 
     document.body.appendChild(link);
     link.click();
     link.remove();
-}
+
   } else {
     alert("ACCESS DENIED");
   }

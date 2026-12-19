@@ -47,9 +47,17 @@ const input = document.getElementById("answer");
 form.addEventListener("submit", function(e) {
   e.preventDefault();
 
-  if (input.value.trim().toUpperCase() === "EGYPT") {
-    alert("ACCESS GRANTED");
-    window.location.href = "https://multicarp.github.io/Anoanimus/";
+ if (input.value.trim().toUpperCase() === "EGYPT") {
+    status.textContent = "ACCESS GRANTED";
+
+    const link = document.createElement("a");
+    link.href = "AM241.docx";
+    link.download = "AM241.docx";
+
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+}
   } else {
     alert("ACCESS DENIED");
   }

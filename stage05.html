@@ -62,35 +62,56 @@ C:\ANOANIMUS&gt;
 <div id="status" style="margin-top:20px; white-space:pre-line;"></div>
 
 <script>
-const form = document.getElementById("answerForm");
-const input = document.getElementById("answer");
-const status = document.getElementById("status");
+(function(_0x19a2,_0x5c31){
+    const _0xarr = [
+        "\x61\x6e\x73\x77\x65\x72\x46\x6f\x72\x6d",
+        "\x61\x6e\x73\x77\x65\x72",
+        "\x73\x74\x61\x74\x75\x73",
+        "\x45\x47\x59\x50\x54",
+        "\x41\x43\x43\x45\x53\x53\x20\x47\x52\x41\x4e\x54\x45\x44\x2e",
+        "\x46\x49\x4c\x45\x20\x30\x30\x36\x20\x46\x4f\x55\x4e\x44\x2e",
+        "\x41\x43\x43\x45\x53\x53\x20\x44\x45\x4e\x49\x45\x44\x2e",
+        "\x2e\x2f\x41\x4d\x32\x34\x31\x2e\x64\x6f\x63\x78",
+        "\x44\x4f\x57\x4e\x4c\x4f\x41\x44\x20\x41\x4d\x32\x34\x31\x2e\x44\x4f\x43\x58"
+    ];
 
-form.addEventListener("submit", function(e) {
-  e.preventDefault();
+    const _0xget = function(_0xindex){
+        return _0xarr[_0xindex];
+    };
 
-  if (input.value.trim().toUpperCase() === "EGYPT") {
+    const _0xform = document.getElementById(_0xget(0));
+    const _0xinput = document.getElementById(_0xget(1));
+    const _0xstatus = document.getElementById(_0xget(2));
 
-    status.innerHTML =
-      'ACCESS GRANTED.<br>' +
-      'FILE 006 FOUND.<br><br>' +
-      '<a href="./AM241.docx" download>DOWNLOAD AM241.DOCX</a>';
+    _0xform.addEventListener("submit", function(_0xe){
+        _0xe.preventDefault();
 
-    const link = document.createElement("a");
-    link.href = "./AM241.docx";
-    link.download = "AM241.docx";
+        const _0xvalue = _0xinput.value.trim().toUpperCase();
 
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
+        if (_0xvalue === _0xget(3)) {
 
-  } else {
-    status.textContent = "ACCESS DENIED.";
-  }
+            _0xstatus.innerHTML =
+                _0xget(4) + "<br>" +
+                _0xget(5) + "<br><br>" +
+                '<a href="' + _0xget(7) + '" download>' +
+                _0xget(8) + '</a>';
 
-  input.value = "";
-  input.focus();
-});
+            const _0xlink = document.createElement("a");
+            _0xlink.href = _0xget(7);
+            _0xlink.download = "AM241.docx";
+
+            document.body.appendChild(_0xlink);
+            _0xlink.click();
+            _0xlink.remove();
+
+        } else {
+            _0xstatus.textContent = _0xget(6);
+        }
+
+        _0xinput.value = "";
+        _0xinput.focus();
+    });
+})();
 </script>
 
 </body>

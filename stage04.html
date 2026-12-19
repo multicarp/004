@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOANIMUS // 04</title>
+
+<style>
+body {
+  background: black;
+  color: #ccc;
+  font: 15px Consolas, monospace;
+  padding: 18px;
+}
+
+input {
+  background: black;
+  color: #ccc;
+  border: none;
+  outline: none;
+  font: inherit;
+  width: 250px;
+  caret-color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+ANOANIMUS SYSTEM<br>
+-----------------<br><br>
+
+FILE 004 / 012<br><br>
+
+ACCESS RESTRICTED.<br><br>
+
+C:\ANOANIMUS&gt;
+
+<form id="answerForm" style="display:inline;">
+  <input
+    id="answer"
+    type="text"
+    autocomplete="off"
+    autocorrect="off"
+    spellcheck="false"
+    autofocus
+  >
+</form>
+
+</div>
+
+<script>
+const form = document.getElementById("answerForm");
+const input = document.getElementById("answer");
+
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  if (input.value.trim() === "1997") {
+    alert("ACCESS GRANTED");
+
+    const link = document.createElement("a");
+    link.href = "fragment_005.pdf";
+    link.download = "fragment_005.pdf";
+
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+  } else {
+    alert("ACCESS DENIED");
+  }
+
+  input.value = "";
+  input.focus();
+});
+</script>
+
+</body>
+</html>
